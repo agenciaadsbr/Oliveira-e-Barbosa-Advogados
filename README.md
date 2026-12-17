@@ -41,3 +41,8 @@ Logos oficiais enviados pelo escritório, recortados e otimizados:
 Fotos do Freepik baixadas pela conta Magnific da agência (versões licenciadas, sem marca d'água):
 hero 12652329 · rotina 11162373 · aposentado 353430881 · assalariado 36291412 ·
 mat-hero 11622224 · mat-trabalho 25630321 · mat-casa 11554333 · mat-docs 11193306.
+
+## LP Trabalhista (`/trabalhista`)
+- Página: `trabalhista.html` · redirect: `redirect-trabalhista.html` (com conversão Google Ads)
+- Site no painel: `oliveira-barbosa-trabalhista` (lp_acessos liberado para o admin)
+- Fotos Freepik (sem marca d'água): trab-hero 26143215 · trab-cansaco 25630602 · trab-demitido 26346296 · trab-docs 5635792 (docs não usada ainda)

@@ -46,6 +46,15 @@
           "value": "noindex"
         }
       ]
+    },
+    {
+      "source": "/redirect-trabalhista",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

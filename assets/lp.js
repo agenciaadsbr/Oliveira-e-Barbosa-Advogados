@@ -30,7 +30,7 @@ window.OB_CONFIG = {
   // A chave anon é pública por design; a leitura exige login e é protegida por RLS.
   site: 'oliveira-barbosa-bancario',
   // todas as LPs do escritório exibidas no painel /dashboard
-  sites: ['oliveira-barbosa-bancario', 'oliveira-barbosa-maternidade'],
+  sites: ['oliveira-barbosa-bancario', 'oliveira-barbosa-maternidade', 'oliveira-barbosa-trabalhista'],
   cliente: 'Oliveira & Barbosa Advogados',
   supabaseUrl: 'https://qxhnjzyhtllmtdrcyygi.supabase.co',
   supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF4aG5qenlodGxsbXRkcmN5eWdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIyMzczNjgsImV4cCI6MjA5NzgxMzM2OH0.DWf4I_x9F--H7ZZHUt_n4V3B__Nlsf1jNZdUV0vNBLU',
