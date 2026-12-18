@@ -30,8 +30,8 @@ window.OB_PAGE = {
   area: 'trabalhista',
   produto: 'trabalhista',
   lpId: 'lp-trabalhista-geral',
-  // WhatsApp do trabalhista — trocar se o escritório usar um número próprio para a área
-  whatsappNumber: '5584999843753',
+  // WhatsApp do trabalhista (Dra. Michele Oliveira)
+  whatsappNumber: '5584920019933',
   whatsappMessage: 'Olá! Acessei a página do Oliveira e Barbosa Advogados e gostaria de entender meus direitos trabalhistas.',
   redirectPath: 'redirect-trabalhista.html'
 };
@@ -580,7 +580,7 @@ p{margin:0}
       </div>
       <div class="trust">
         <span><svg><use href="#i-scale"/></svg>OAB/RN 19.867 · OAB/RN 20.269</span>
-        <span><svg><use href="#i-pin"/></svg>Natal/RN · online em RN, PB, PE e AP</span>
+        <span><svg><use href="#i-pin"/></svg>Natal · atendimento em todo o RN</span>
         <span><svg><use href="#i-lock"/></svg>Conversa reservada</span>
       </div>
     </div>
@@ -905,9 +905,9 @@ p{margin:0}
     </div>
     <div class="mapwrap rv" id="regiao">
       <div class="eyebrow" style="justify-content:flex-end;display:flex"><i></i>REGIÃO DE ATENDIMENTO</div>
-      <h3 style="text-align:right;font-size:clamp(20px,2.2vw,26px);margin-bottom:24px">RN, PB, PE e AP</h3>
-      <div class="tilemap" id="tilemap" role="img" aria-label="Mapa do Brasil destacando Rio Grande do Norte (sede), Paraíba, Pernambuco e Amapá"></div>
-      <div class="maplegend"><span><i style="background:#fff"></i>Sede em Natal</span><span><i style="background:var(--sky)"></i>Atendimento online</span></div>
+      <h3 style="text-align:right;font-size:clamp(20px,2.2vw,26px);margin-bottom:24px">Rio Grande do Norte</h3>
+      <div class="tilemap" id="tilemap" role="img" aria-label="Mapa do Brasil destacando o Rio Grande do Norte"></div>
+      <div class="maplegend"><span><i style="background:#fff"></i>Sede em Natal · atendimento em todo o RN</span></div>
     </div>
   </div>
 </section>
@@ -936,7 +936,7 @@ p{margin:0}
       <div class="perks">
         <span><svg><use href="#i-check"/></svg>Só nome e WhatsApp</span>
         <span><svg><use href="#i-lock"/></svg>Reservado e sem julgamentos</span>
-        <span><svg><use href="#i-pin"/></svg>RN · PB · PE · AP</span>
+        <span><svg><use href="#i-pin"/></svg>Atendimento em todo o RN</span>
       </div>
     </div>
     <form class="form rv" id="leadForm" novalidate>
@@ -956,10 +956,10 @@ p{margin:0}
   <div class="wrap">
     <div>
       <a class="logo" href="#inicio"><img src="assets/logo-branco.webp" width="436" height="132" alt="Oliveira &amp; Barbosa Advogados" loading="lazy" style="height:52px;width:auto"></a>
-      <p>Direito Trabalhista, Previdenciário e Bancário. Natal/RN, com atendimento online em RN, PB, PE e AP.</p>
+      <p>Direito Trabalhista, Previdenciário e Bancário. Natal/RN, com atendimento em todo o Rio Grande do Norte.</p>
     </div>
     <div><h4>Responsáveis</h4><ul><li>Matheus Barbosa · OAB/RN 19.867</li><li>Michele Oliveira · OAB/RN 20.269</li></ul></div>
-    <div><h4>Contato</h4><ul><li><a href="#contato" data-cta="footer">WhatsApp (84) 9 9984-3753</a></li><li>Av. Dão Silveira, 3860 — Loja 03, Natal/RN</li><li>Seg. a sex., 8h às 18h</li><li><a href="politica-de-privacidade.html">Política de privacidade</a></li></ul></div>
+    <div><h4>Contato</h4><ul><li><a href="#contato" data-cta="footer">WhatsApp (84) 9 2001-9933</a></li><li>Av. Dão Silveira, 3860 — Loja 03, Natal/RN</li><li>Seg. a sex., 8h às 18h</li><li><a href="politica-de-privacidade.html">Política de privacidade</a></li></ul></div>
   </div>
   <div class="base"><div class="wrap"><span>© 2026 Oliveira &amp; Barbosa Advogados</span><span>Conteúdo informativo. Não substitui a análise individual do caso.</span></div></div>
 </footer>
@@ -1030,7 +1030,7 @@ p{margin:0}
 
   /* Mapa */
   const states = [['RR',2,0],['AP',4,0],['AM',1,1],['PA',3,1],['MA',5,1],['CE',6,1],['RN',7,1],['AC',0,2],['RO',1,2],['MT',2,2],['TO',3,2],['PI',5,2],['PB',7,2],['MS',2,3],['GO',3,3],['DF',4,3],['BA',5,3],['PE',7,3],['SP',3,4],['MG',4,4],['ES',5,4],['SE',6,4],['AL',7,4],['PR',3,5],['RJ',4,5],['SC',3,6],['RS',3,7]];
-  const onS = { RN: 'hq', PB: 'on', PE: 'on', AP: 'on' };
+  const onS = { RN: 'hq' };
   const tm = $('#tilemap');
   tm.style.gridTemplateRows = 'repeat(8,auto)';
   tm.innerHTML = states.map(([s, c, r]) => `<span class="${onS[s] || ''}" style="grid-column:${c + 1};grid-row:${r + 1}">${s}</span>`).join('');
